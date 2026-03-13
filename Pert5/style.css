@@ -1,0 +1,27 @@
+body{
+    font-family: 'Arial';
+    text-align: center;
+    background-color: #f8f8f8;
+}
+
+img{
+    width:150px;
+    border-radius:10px;
+}
+
+table{
+    margin:auto;
+    border-collapse: collapse;
+    width:70%;
+    background-color: #afa8a8;
+}
+
+th, td{
+    border:1px solid black;
+    padding:8px;
+    text-align:center;
+}
+
+th{
+    background-color:#00c3ff;
+}
